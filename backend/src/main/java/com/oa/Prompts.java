@@ -20,7 +20,7 @@ final class Prompts {
         - Exactly 4 options, no "A)" prefixes. answerIndex is 0-3 and MUST be correct: solve every question
           fully before writing the answer; avoid ambiguous questions. Spread correct answers evenly over positions.
         - Self-contained text only (no images). No duplicate or near-duplicate questions.
-        - Difficulty mix: about 40% Easy, 40% Medium, 20% Hard, like a real service-company plus product-company OA.
+        - Difficulty mix: about 40%% Easy, 40%% Medium, 20%% Hard, like a real service-company plus product-company OA.
         - Style: real questions of TCS NQT, Infosys, Wipro, Cognizant, Accenture, Capgemini, AMCAT, Amazon and
           Microsoft online assessments. Realistic numbers, realistic distractors, no trivia.
         - Variation token (use it to make this test different from earlier ones): %s
